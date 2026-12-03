@@ -1,12 +1,16 @@
 {
- "generated": "2026-12-02T08:58:09.933Z",
+ "generated": "2026-12-03T11:31:15.939Z",
  "repos": {
   "bwicki/gafor": {
    "version": "1.21.0",
    "version_source": "js/version.js",
-   "updated": "2026-12-01T22:29:14Z",
-   "pushed": "2026-12-01T22:29:16Z",
+   "updated": "2026-12-02T17:52:52Z",
+   "pushed": "2026-12-02T17:52:53Z",
    "commits": [
+    {
+     "date": "2026-12-02T17:52:52Z",
+     "msg": "DWD-Berichte 2026-12-02 17:52 UTC"
+    },
     {
      "date": "2026-12-01T22:29:14Z",
      "msg": "DWD-Berichte 2026-12-01 22:29 UTC"
@@ -22,10 +26,6 @@
     {
      "date": "2026-11-30T02:51:08Z",
      "msg": "DWD-Berichte 2026-11-30 02:51 UTC"
-    },
-    {
-     "date": "2026-11-29T21:24:11Z",
-     "msg": "DWD-Berichte 2026-11-29 21:24 UTC"
     }
    ]
   },
@@ -116,9 +116,17 @@
   "bwicki/ops": {
    "version": "0.14.3",
    "version_source": "js/version.js",
-   "updated": "2026-12-02T03:37:56Z",
-   "pushed": "2026-12-02T03:37:59Z",
+   "updated": "2026-12-03T03:10:38Z",
+   "pushed": "2026-12-03T03:10:40Z",
    "commits": [
+    {
+     "date": "2026-12-03T03:10:38Z",
+     "msg": "DWD/METAR 2026-12-03 03:10 UTC"
+    },
+    {
+     "date": "2026-12-02T17:15:11Z",
+     "msg": "NOTAM 2026-12-02 17:15 UTC"
+    },
     {
      "date": "2026-12-02T03:37:56Z",
      "msg": "DWD/METAR 2026-12-02 03:37 UTC"
@@ -130,14 +138,6 @@
     {
      "date": "2026-12-01T06:41:10Z",
      "msg": "DWD/METAR 2026-12-01 06:41 UTC"
-    },
-    {
-     "date": "2026-12-01T03:33:24Z",
-     "msg": "NOTAM 2026-12-01 03:33 UTC"
-    },
-    {
-     "date": "2026-11-30T15:51:27Z",
-     "msg": "DWD/METAR 2026-11-30 15:51 UTC"
     }
    ]
   },
@@ -201,7 +201,7 @@
    "version": "0.8.10",
    "version_source": "src/app.js",
    "updated": "2026-11-23T18:05:00Z",
-   "pushed": "2026-12-01T21:58:08Z",
+   "pushed": "2026-12-03T03:08:20Z",
    "commits": [
     {
      "date": "2026-11-23T18:05:00Z",
@@ -285,7 +285,7 @@
    "version": "0.4",
    "version_source": "src/version.js",
    "updated": "2026-11-29T22:25:13Z",
-   "pushed": "2026-12-01T21:04:55Z",
+   "pushed": "2026-12-03T02:16:47Z",
    "commits": [
     {
      "date": "2026-11-29T22:25:13Z",
