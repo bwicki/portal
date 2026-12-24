@@ -1,12 +1,16 @@
 {
- "generated": "2026-12-24T15:40:55.279Z",
+ "generated": "2026-12-24T21:17:09.806Z",
  "repos": {
   "bwicki/gafor": {
    "version": "1.21.0",
    "version_source": "js/version.js",
-   "updated": "2026-12-24T10:08:08Z",
-   "pushed": "2026-12-24T10:08:09Z",
+   "updated": "2026-12-24T17:23:35Z",
+   "pushed": "2026-12-24T17:23:36Z",
    "commits": [
+    {
+     "date": "2026-12-24T17:23:35Z",
+     "msg": "DWD-Berichte 2026-12-24 17:23 UTC"
+    },
     {
      "date": "2026-12-24T10:08:08Z",
      "msg": "DWD-Berichte 2026-12-24 10:08 UTC"
@@ -22,10 +26,6 @@
     {
      "date": "2026-12-23T17:37:02Z",
      "msg": "DWD-Berichte 2026-12-23 17:37 UTC"
-    },
-    {
-     "date": "2026-12-23T10:37:08Z",
-     "msg": "DWD-Berichte 2026-12-23 10:37 UTC"
     }
    ]
   },
@@ -116,9 +116,17 @@
   "bwicki/ops": {
    "version": "0.14.3",
    "version_source": "js/version.js",
-   "updated": "2026-12-24T10:06:17Z",
-   "pushed": "2026-12-24T10:06:19Z",
+   "updated": "2026-12-24T17:11:59Z",
+   "pushed": "2026-12-24T17:12:01Z",
    "commits": [
+    {
+     "date": "2026-12-24T17:11:59Z",
+     "msg": "DWD/METAR 2026-12-24 17:11 UTC"
+    },
+    {
+     "date": "2026-12-24T17:01:00Z",
+     "msg": "NOTAM 2026-12-24 17:01 UTC"
+    },
     {
      "date": "2026-12-24T10:06:17Z",
      "msg": "DWD/METAR 2026-12-24 10:06 UTC"
@@ -130,14 +138,6 @@
     {
      "date": "2026-12-24T03:00:11Z",
      "msg": "NOTAM 2026-12-24 03:00 UTC"
-    },
-    {
-     "date": "2026-12-24T02:56:59Z",
-     "msg": "DWD/METAR 2026-12-24 02:56 UTC"
-    },
-    {
-     "date": "2026-12-23T22:48:46Z",
-     "msg": "DWD/METAR 2026-12-23 22:48 UTC"
     }
    ]
   },
