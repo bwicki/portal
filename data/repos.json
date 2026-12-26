@@ -1,12 +1,16 @@
 {
- "generated": "2026-12-26T16:20:04.815Z",
+ "generated": "2026-12-26T20:50:56.236Z",
  "repos": {
   "bwicki/gafor": {
    "version": "1.21.0",
    "version_source": "js/version.js",
-   "updated": "2026-12-26T15:39:12Z",
-   "pushed": "2026-12-26T15:39:13Z",
+   "updated": "2026-12-26T19:44:40Z",
+   "pushed": "2026-12-26T19:44:41Z",
    "commits": [
+    {
+     "date": "2026-12-26T19:44:40Z",
+     "msg": "DWD-Berichte 2026-12-26 19:44 UTC"
+    },
     {
      "date": "2026-12-26T15:39:12Z",
      "msg": "DWD-Berichte 2026-12-26 15:39 UTC"
@@ -22,16 +26,12 @@
     {
      "date": "2026-12-25T21:55:51Z",
      "msg": "DWD-Berichte 2026-12-25 21:55 UTC"
-    },
-    {
-     "date": "2026-12-25T16:52:51Z",
-     "msg": "DWD-Berichte 2026-12-25 16:52 UTC"
     }
    ]
   },
   "bwicki/stueve": {
    "version": "0.12.2",
-   "version_source": "commit",
+   "version_source": "js/app.js",
    "updated": "2026-11-16T10:28:14Z",
    "pushed": "2026-11-16T10:28:16Z",
    "commits": [
@@ -58,8 +58,8 @@
    ]
   },
   "bwicki/cockpit": {
-   "version": null,
-   "version_source": null,
+   "version": "260824.21-1720",
+   "version_source": "index.html",
    "updated": "2026-10-31T14:19:18Z",
    "pushed": "2026-10-31T14:19:20Z",
    "commits": [
@@ -87,7 +87,7 @@
   },
   "bwicki/o2": {
    "version": "0.3.1",
-   "version_source": "commit",
+   "version_source": "js/version.js",
    "updated": "2026-10-31T14:19:20Z",
    "pushed": "2026-10-31T14:19:22Z",
    "commits": [
@@ -116,9 +116,17 @@
   "bwicki/ops": {
    "version": "0.14.3",
    "version_source": "js/version.js",
-   "updated": "2026-12-26T15:03:28Z",
-   "pushed": "2026-12-26T15:03:31Z",
+   "updated": "2026-12-26T19:22:44Z",
+   "pushed": "2026-12-26T19:22:46Z",
    "commits": [
+    {
+     "date": "2026-12-26T19:22:44Z",
+     "msg": "DWD/METAR 2026-12-26 19:22 UTC"
+    },
+    {
+     "date": "2026-12-26T19:21:41Z",
+     "msg": "NOTAM 2026-12-26 19:21 UTC"
+    },
     {
      "date": "2026-12-26T15:03:28Z",
      "msg": "NOTAM 2026-12-26 15:03 UTC"
@@ -130,14 +138,6 @@
     {
      "date": "2026-12-26T08:24:37Z",
      "msg": "NOTAM 2026-12-26 08:24 UTC"
-    },
-    {
-     "date": "2026-12-26T07:50:57Z",
-     "msg": "DWD/METAR 2026-12-26 07:50 UTC"
-    },
-    {
-     "date": "2026-12-26T02:01:42Z",
-     "msg": "NOTAM 2026-12-26 02:01 UTC"
     }
    ]
   },
@@ -170,8 +170,8 @@
    ]
   },
   "bwicki/gb_notion_frontend": {
-   "version": null,
-   "version_source": null,
+   "version": "261116-01",
+   "version_source": "index.html",
    "updated": "2026-11-16T09:43:06Z",
    "pushed": "2026-11-16T09:43:12Z",
    "commits": [
@@ -367,7 +367,7 @@
   },
   "bwicki/diashow": {
    "version": "1.9.0",
-   "version_source": "commit",
+   "version_source": "js/version.js",
    "updated": "2026-11-16T10:28:16Z",
    "pushed": "2026-11-16T10:28:21Z",
    "commits": [
