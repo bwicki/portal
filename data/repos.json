@@ -1,12 +1,16 @@
 {
- "generated": "2026-12-27T14:30:42.079Z",
+ "generated": "2026-12-27T19:43:09.669Z",
  "repos": {
   "bwicki/gafor": {
    "version": "1.21.0",
    "version_source": "js/version.js",
-   "updated": "2026-12-27T09:29:49Z",
-   "pushed": "2026-12-27T09:29:50Z",
+   "updated": "2026-12-27T16:40:00Z",
+   "pushed": "2026-12-27T16:40:01Z",
    "commits": [
+    {
+     "date": "2026-12-27T16:40:00Z",
+     "msg": "DWD-Berichte 2026-12-27 16:40 UTC"
+    },
     {
      "date": "2026-12-27T09:29:49Z",
      "msg": "DWD-Berichte 2026-12-27 09:29 UTC"
@@ -22,10 +26,6 @@
     {
      "date": "2026-12-26T19:44:40Z",
      "msg": "DWD-Berichte 2026-12-26 19:44 UTC"
-    },
-    {
-     "date": "2026-12-26T15:39:12Z",
-     "msg": "DWD-Berichte 2026-12-26 15:39 UTC"
     }
    ]
   },
@@ -116,9 +116,17 @@
   "bwicki/ops": {
    "version": "0.14.3",
    "version_source": "js/version.js",
-   "updated": "2026-12-27T09:12:06Z",
-   "pushed": "2026-12-27T09:12:08Z",
+   "updated": "2026-12-27T16:28:11Z",
+   "pushed": "2026-12-27T16:28:13Z",
    "commits": [
+    {
+     "date": "2026-12-27T16:28:11Z",
+     "msg": "NOTAM 2026-12-27 16:28 UTC"
+    },
+    {
+     "date": "2026-12-27T16:02:17Z",
+     "msg": "DWD/METAR 2026-12-27 16:02 UTC"
+    },
     {
      "date": "2026-12-27T09:12:06Z",
      "msg": "NOTAM 2026-12-27 09:12 UTC"
@@ -130,14 +138,6 @@
     {
      "date": "2026-12-27T02:26:30Z",
      "msg": "DWD/METAR 2026-12-27 02:26 UTC"
-    },
-    {
-     "date": "2026-12-27T02:15:31Z",
-     "msg": "NOTAM 2026-12-27 02:15 UTC"
-    },
-    {
-     "date": "2026-12-26T22:56:12Z",
-     "msg": "NOTAM 2026-12-26 22:56 UTC"
     }
    ]
   },
@@ -254,11 +254,19 @@
    ]
   },
   "bwicki/s2_flightplanning": {
-   "version": "1.67.0",
+   "version": "1.69.0",
    "version_source": "app.js",
-   "updated": "2026-10-31T14:19:31Z",
-   "pushed": "2026-10-31T14:19:33Z",
+   "updated": "2026-12-27T15:41:47Z",
+   "pushed": "2026-12-27T15:44:14Z",
    "commits": [
+    {
+     "date": "2026-12-27T15:41:47Z",
+     "msg": "v1.69.0: use surface pressure, temperature and 10 m wind of the launch hour instead of now"
+    },
+    {
+     "date": "2026-12-27T15:37:49Z",
+     "msg": "Cut-down Alt im Kästchen «S2/RR4 Config Data» in m AGL statt m AMSL (die S2 erwartet Höhe über Grund); v1.68.0"
+    },
     {
      "date": "2026-10-31T14:19:31Z",
      "msg": "Aufrufzähler für portal.wicki.aero eingebunden (hit.js, meldet nur die App-ID)"
@@ -270,23 +278,19 @@
     {
      "date": "2026-08-27T21:18:03Z",
      "msg": "c"
-    },
-    {
-     "date": "2026-08-27T20:39:28Z",
-     "msg": "c"
-    },
-    {
-     "date": "2026-08-27T20:20:19Z",
-     "msg": "c"
     }
    ]
   },
   "bwicki/s2ground": {
    "version": "0.4",
    "version_source": "src/version.js",
-   "updated": "2026-11-29T22:25:13Z",
-   "pushed": "2026-12-27T10:16:35Z",
+   "updated": "2026-12-27T15:37:54Z",
+   "pushed": "2026-12-27T15:37:55Z",
    "commits": [
+    {
+     "date": "2026-12-27T15:37:54Z",
+     "msg": "README: Web Serial auf Android ab Chrome 148 (mit RR4 ungetestet), s2stueve Follow-Modus als umgesetzt vermerkt"
+    },
     {
      "date": "2026-11-29T22:25:13Z",
      "msg": "Labor-Seite RR4-Leitungstest v1.0 (S2 Ground Box, Phase P1a)"
@@ -302,19 +306,19 @@
     {
      "date": "2026-11-21T09:17:22Z",
      "msg": "Passwort ändern: eigener Name oben rechts öffnet den Dialog (aktuelles + neues Passwort); Masteruser setzt Passwörter je Benutzer"
-    },
-    {
-     "date": "2026-11-21T09:12:37Z",
-     "msg": "Admin: «Benutzer hinzufügen» – Felder, Masteruser-Haken und Knopf auf einer Zeile, unten ausgerichtet"
     }
    ]
   },
   "bwicki/s2_stueve": {
-   "version": "1.03.04",
+   "version": "1.04.01",
    "version_source": "index.html",
-   "updated": "2026-10-31T14:19:36Z",
-   "pushed": "2026-10-31T14:19:38Z",
+   "updated": "2026-12-27T15:37:51Z",
+   "pushed": "2026-12-27T15:37:53Z",
    "commits": [
+    {
+     "date": "2026-12-27T15:37:51Z",
+     "msg": "Handy: Hintergrundlinien unter 700 px Diagrammbreite ausgedünnt (aus v1.03.05 übernommen, Follow-Modus bleibt); v1.04.01"
+    },
     {
      "date": "2026-10-31T14:19:36Z",
      "msg": "Aufrufzähler für portal.wicki.aero eingebunden (hit.js, meldet nur die App-ID)"
@@ -330,10 +334,6 @@
     {
      "date": "2026-08-25T17:33:59Z",
      "msg": "Create CNAME"
-    },
-    {
-     "date": "2026-08-12T13:39:51Z",
-     "msg": "Add files via upload"
     }
    ]
   },
