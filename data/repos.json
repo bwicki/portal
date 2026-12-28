@@ -1,12 +1,16 @@
 {
- "generated": "2026-12-28T06:19:08.016Z",
+ "generated": "2026-12-28T17:44:28.979Z",
  "repos": {
   "bwicki/gafor": {
    "version": "1.21.0",
    "version_source": "js/version.js",
-   "updated": "2026-12-28T00:57:49Z",
-   "pushed": "2026-12-28T00:57:50Z",
+   "updated": "2026-12-28T07:58:41Z",
+   "pushed": "2026-12-28T07:58:42Z",
    "commits": [
+    {
+     "date": "2026-12-28T07:58:41Z",
+     "msg": "DWD-Berichte 2026-12-28 07:58 UTC"
+    },
     {
      "date": "2026-12-28T00:57:49Z",
      "msg": "DWD-Berichte 2026-12-28 00:57 UTC"
@@ -22,10 +26,6 @@
     {
      "date": "2026-12-27T09:29:49Z",
      "msg": "DWD-Berichte 2026-12-27 09:29 UTC"
-    },
-    {
-     "date": "2026-12-27T02:30:51Z",
-     "msg": "DWD-Berichte 2026-12-27 02:30 UTC"
     }
    ]
   },
@@ -116,9 +116,21 @@
   "bwicki/ops": {
    "version": "0.14.3",
    "version_source": "js/version.js",
-   "updated": "2026-12-28T00:34:30Z",
-   "pushed": "2026-12-28T00:34:32Z",
+   "updated": "2026-12-28T17:39:44Z",
+   "pushed": "2026-12-28T17:39:47Z",
    "commits": [
+    {
+     "date": "2026-12-28T17:39:44Z",
+     "msg": "DWD/METAR 2026-12-28 17:39 UTC"
+    },
+    {
+     "date": "2026-12-28T07:43:30Z",
+     "msg": "NOTAM 2026-12-28 07:43 UTC"
+    },
+    {
+     "date": "2026-12-28T07:02:53Z",
+     "msg": "DWD/METAR 2026-12-28 07:02 UTC"
+    },
     {
      "date": "2026-12-28T00:34:30Z",
      "msg": "NOTAM 2026-12-28 00:34 UTC"
@@ -126,18 +138,6 @@
     {
      "date": "2026-12-28T00:18:31Z",
      "msg": "DWD/METAR 2026-12-28 00:18 UTC"
-    },
-    {
-     "date": "2026-12-27T20:52:18Z",
-     "msg": "NOTAM 2026-12-27 20:52 UTC"
-    },
-    {
-     "date": "2026-12-27T20:33:19Z",
-     "msg": "DWD/METAR 2026-12-27 20:33 UTC"
-    },
-    {
-     "date": "2026-12-27T16:28:11Z",
-     "msg": "NOTAM 2026-12-27 16:28 UTC"
     }
    ]
   },
@@ -201,7 +201,7 @@
    "version": "0.8.10",
    "version_source": "src/app.js",
    "updated": "2026-11-23T18:05:00Z",
-   "pushed": "2026-12-27T10:44:03Z",
+   "pushed": "2026-12-28T12:27:29Z",
    "commits": [
     {
      "date": "2026-11-23T18:05:00Z",
@@ -285,7 +285,7 @@
    "version": "0.4",
    "version_source": "src/version.js",
    "updated": "2026-12-27T15:37:54Z",
-   "pushed": "2026-12-27T15:37:55Z",
+   "pushed": "2026-12-28T11:29:53Z",
    "commits": [
     {
      "date": "2026-12-27T15:37:54Z",
